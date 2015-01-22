@@ -19,13 +19,18 @@ Spawn-reading related functionality, which is just the map-start and map-end fun
 
 Implementation of most statistics and SQL-related things.
 
-## multi1v1/weaponmenu.sp
+## multi1v1/weaponlogic.sp
 
 Handles creating the ``guns`` menus players see. This also contains ``Weapons_MapStart``, which is responsible for reading the server's ``configs/multi1v1_weapons.cfg`` file.
 
-## multi1v1/natives.sp
 
-All natives are implemented here. Most are relatively dumb and just verify a parameter is valid and return some global variable. 
+## multi1v1/weaponlogic.sp
+
+Handles creating the ``guns`` menus players see. This also contains ``Weapons_MapStart``, which is responsible for reading the server's ``configs/multi1v1_weapons.cfg`` file.
+
+## multi1v1/roundtypes.sp
+
+Implementation of registering, choosing, and handling round types, including calling round-type handler functions and creating the menus.
 
 ## multi1v1.sp
 
