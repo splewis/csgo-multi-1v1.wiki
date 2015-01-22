@@ -4,6 +4,10 @@
 
 See the [changelog](CHANGELOG.md) for notes on what has actually changed.
 
+#### New requirements
+
+**You must have sourcemod 1.7 installed on the game server.**
+
 #### New files
 
 1. Make sure you placed ``configs/multi1v1_weapons.cfg`` onto the server, as this is a new file
