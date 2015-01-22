@@ -15,6 +15,10 @@ You need a MySQL server running somewhere. Many web hosting companies provided m
 
 If you are using a remote server as your MySQL server, make sure you remote connections are allowed. (by default they aren't, usually you can just edit the ``bind-address`` ip in  ``/etc/mysql/my.cnf`` to do so)
 
+Once your database is set up, you must add a new entry to ``addons/sourcemod/configs/databases.cfg`` with the name "multi1v1". 
+
+**Note:** if you only want the stats and no website, you could stop here and be done.
+
 #### Setting up the web server
 
 coming soon...
