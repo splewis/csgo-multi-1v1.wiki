@@ -11,7 +11,7 @@ You could make other choices for the above 3 options while using the multi1v1 pl
 
 #### Setting up MySQL
 
-You need a MySQL server running somewhere. Many web hosting companies provided managed services that include a MySQL server. If you are willing to do some light-command line work, you could get a cheap VPS from a company like [Digital Ocean](digitalocean.com) and [install MySQL on it](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu). From that you can create a database, create a user, and grant permissions to the user on the database.
+You need a MySQL server running somewhere. Many web hosting companies provided managed services that include a MySQL server. If you are willing to do some light-command line work, you could get a cheap VPS from a company like [Digital Ocean](https://www.digitalocean.com) and [install MySQL on it](https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu). From that you can create a database, create a user, and grant permissions to the user on the database.
 
 If you are using a remote server as your MySQL server, make sure you remote connections are allowed. (by default they aren't, usually you can just edit the ``bind-address`` ip in  ``/etc/mysql/my.cnf`` to do so)
 
