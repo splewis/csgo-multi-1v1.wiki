@@ -25,3 +25,7 @@ See the [changelog](CHANGELOG.md) for notes on what has actually changed.
 1. The ``multi1v1_online_stats_viewer`` has cvars: ``sm_multi1v1_stats_url`` and ``sm_multi1v1_top_url``, you can edit these in the auto-generated ``cfg/sourcemod/multi1v1/multi1v1_online_stats_viewer.cfg``. Note that the format for the ``sm_multi1v1_stats_url`` has changed, read it's description for more info.
 
 Note: new fields added to the multi1v1_stats table will be automatically added by the plugin if needed
+
+#### Database considerations
+
+You don't need to touch your multi1v1_stats table, but the plugin will now also track round-type specific rating types when a round type is marked as ranked. The default rifle, pistol, and awp round types are all marked as ranked and will store data in the ``rifleRating``, ``pistolRating``, and ``awpRating`` fields respectively.
