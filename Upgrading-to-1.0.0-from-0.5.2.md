@@ -20,7 +20,7 @@ See the [changelog](CHANGELOG.md) for notes on what has actually changed.
 
 #### Cvars
 
-1. You should delete cfg/sourcemod/multi1v1/multi1v1.cfg and let the plugin regenerate the file (not required, but highly recommended) since there are new cvars and new descriptions
+1. You should delete ``cfg/sourcemod/multi1v1/multi1v1.cfg`` and let the plugin regenerate the file (not required, but highly recommended) since there are new cvars and new descriptions
 1. ``sm_multi1v1_guns_menu_first_connect`` was replaced with a more generic ``sm_multi1v1_menu_open_behavior``
 1. The ``multi1v1_online_stats_viewer`` has cvars: ``sm_multi1v1_stats_url`` and ``sm_multi1v1_top_url``, you can edit these in the auto-generated ``cfg/sourcemod/multi1v1/multi1v1_online_stats_viewer.cfg``. Note that the format for the ``sm_multi1v1_stats_url`` has changed, read it's description for more info.
 
