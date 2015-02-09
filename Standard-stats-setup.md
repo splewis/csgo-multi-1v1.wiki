@@ -21,8 +21,18 @@ Once your database is set up, you must add a new entry on the CS:GO server to ``
 
 #### Setting up the web server
 
-coming soon...
+Extract the contents of the multi1v1_web zip download to where your web server serves file from (e.g. /var/www/ with Apache2), then edit the includes/config.inc.php file with your database and steam api credentials.
+
+See the [web readme](https://github.com/splewis/csgo-multi-1v1/blob/master/web/readme.md) for more deatils.
 
 #### Setting up the game server plugin
 
-coming soon...
+The multi1v1 package download included the ``multi1v1_online_stats_viewer.smx`` plugin file in the ``addons/sourcemod/plugins/disabled`` directory. Move this file up to the ``addons/sourcemod/plugins`` directory. Once you do that, that plugin will autogenerate the ``cfg/sourcemod/multi1v1/multi1v1_online_stats_viewer.cfg`` file, which you can set cvars in.
+
+In particular, you will need to set ``sm_multi1v1_stats_url`` and ``sm_multi1v1_top_url``.
+
+With the stock web interface, you should set these to:
+```
+sm_multi1v1_stats_url "http://www.mywebsite.com/1v1stats/redirect.php?id={USER}"
+sm_multi1v1_top_url "http://www.mywebsite.com/1v1stats/redirect.php"
+```
