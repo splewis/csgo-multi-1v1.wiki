@@ -21,7 +21,7 @@ Once your database is set up, you must add a new entry on the CS:GO server to ``
 
 #### Setting up the web server
 
-Extract the contents of the multi1v1_web zip download to where your web server serves file from (e.g. /var/www/ with Apache2), then edit the includes/config.inc.php file with your database and steam api credentials.
+Extract the contents of the multi1v1_web zip download to where your web server serves pages from (e.g. /var/www/ with Apache2), setup any web server configuration, then edit the includes/config.inc.php file with your database and steam api credentials.
 
 See the [web readme](https://github.com/splewis/csgo-multi-1v1/blob/master/web/readme.md) for more deatils.
 
