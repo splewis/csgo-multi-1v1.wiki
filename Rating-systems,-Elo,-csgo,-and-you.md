@@ -20,7 +20,7 @@ Another value used in the update equations is typically K, often called the "K f
 
 ## Other rating systems
 
-Here are some alternatives to the Elo method:
+Here are some alternatives to the Elo method, all of which are generally more sophisticated:
 
 1. [Glicko-2](http://www.glicko.net/glicko/glicko2.pdf)
 1. [TrueSkill](http://research.microsoft.com/en-us/projects/trueskill/) (well known for Microsoft's use of it in Xbox Live matchmaking)
