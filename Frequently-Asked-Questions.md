@@ -10,7 +10,7 @@ Edit them in ``cfg/sourcemod/multi1v1/game_cvars.cfg``.
 
 In ``cfg/sourcemod/multi1v1/multi1v1.cfg``, set:
 
-``sm_multi1v1_pistol_behavior 0`` 
+- ``sm_multi1v1_pistol_behavior 0`` 
 
 ### How can I disable pistols in AWP rounds only?
 
