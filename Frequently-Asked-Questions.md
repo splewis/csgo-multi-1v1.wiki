@@ -17,3 +17,7 @@ In ``cfg/sourcemod/multi1v1/multi1v1.cfg``, set:
 In ``cfg/sourcemod/multi1v1/multi1v1.cfg``, set:
 - ``sm_multi1v1_pistol_behavior 3``
 - ``sm_multi1v1_default_pistol ""``
+
+### I don't have a MySQL database, can I still get player stats?
+
+No, they can only be stored via MySQL currently.
