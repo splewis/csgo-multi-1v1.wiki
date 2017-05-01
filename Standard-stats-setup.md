@@ -23,7 +23,7 @@ Once your database is set up, you must add a new entry on the CS:GO server to ``
 
 You have to do this yourself, or find someone else's open-source multi1v1 stats website. 
 
-You may try to use the php pages that were released until [1.1.5](https://github.com/splewis/csgo-multi-1v1/releases/tag/1.1.5), but you will get no support for using/installing it.
+You may try to use the php pages that were released until [1.1.5](https://github.com/splewis/csgo-multi-1v1/releases/tag/1.1.5) (see multi1v1_web_1.1.5.zip), but you will get no support for using/installing it.
 
 #### Setting up the game server plugin
 
