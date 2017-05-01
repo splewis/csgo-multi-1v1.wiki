@@ -21,9 +21,9 @@ Once your database is set up, you must add a new entry on the CS:GO server to ``
 
 #### Setting up the web server
 
-Extract the contents of the multi1v1_web zip download to where your web server serves pages from (e.g. /var/www/ with Apache2), setup any web server configuration, then edit the includes/config.inc.php file with your database and steam api credentials.
+You have to do this yourself, or find someone else's open-source multi1v1 stats website. 
 
-See the [web readme](https://github.com/splewis/csgo-multi-1v1/blob/master/web/readme.md) for more deatils.
+You may try to use the php pages that were released until [1.1.5](https://github.com/splewis/csgo-multi-1v1/releases/tag/1.1.5), but you will get no support for using/installing it.
 
 #### Setting up the game server plugin
 
