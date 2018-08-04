@@ -1,3 +1,7 @@
+**This page is no longer up to date. The MOTD popup used to view stats is gone in panorama CS:GO so the multi1v1_online_stats_viewer plugin has been deleted.**
+
+
+
 # Stats setup
 
 This is a brief overview of how you can setup a stats website for your multi1v1 server. There are other ways you can display and store stats - but this guide is intended for those not interesting in developing their own code to do so.
